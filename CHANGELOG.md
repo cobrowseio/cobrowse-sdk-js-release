@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [3.32.1](#) (2026-11-23)
+
+
+### Bug Fixes
+
+* attach UI styles before mounting so the select dropdown never paints unstyled ([#630](#)) ([2b1fe7c](#))
+* highlights don't require a title ([#632](#)) ([488d7a1](#))
+
 ## [3.32.0](#) (2026-11-18)
 
 
