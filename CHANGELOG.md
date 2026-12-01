@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [3.33.0](#) (2026-12-01)
+
+
+### Features
+
+* always serialise visibility and interactivity state ([#636](#)) ([c53024c](#))
+
+
+### Bug Fixes
+
+* adapt full device bitrate to network conditions ([#628](#)) ([7556cc8](#))
+
 ### [3.32.2](#) (2026-11-27)
 
 ### [3.32.1](#) (2026-11-23)
