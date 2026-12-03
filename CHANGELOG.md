@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [3.33.3](#) (2026-12-03)
+
+
+### Bug Fixes
+
+* in universal cobrowse, open about:blank popups in new tabs ([#634](#)) ([be0b91b](#))
+
 ### [3.33.2](#) (2026-12-03)
 
 ### [3.33.1](#) (2026-12-03)
