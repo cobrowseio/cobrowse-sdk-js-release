@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [3.33.4](#) (2026-12-08)
+
+
+### Bug Fixes
+
+* only let an agent change the content of an element the user can edit ([#645](#)) ([07c1e55](#))
+
 ### [3.33.3](#) (2026-12-03)
 
 
