@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [3.33.8](#) (2026-12-17)
+
+
+### Bug Fixes
+
+* ignore annotations that don't name an agent ([#655](#)) ([f19312b](#))
+* send the device id as it is at each request ([#656](#)) ([31b08b0](#))
+
 ### [3.33.7](#) (2026-12-15)
 
 ### [3.33.6](#) (2026-12-11)
